@@ -37,6 +37,7 @@
     ]
   },
   "resolutions": {
-    "caniuse-lite": "^1.0.30001810"
+    "caniuse-lite": "^1.0.30001810",
+    "@babel/helper-compilation-targets": "^7.29.17"
   }
 }
